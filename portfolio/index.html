@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="bg-gradient" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo">Portfolio</a>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="home" class="hero">
+      <p class="hero-greeting animate-on-scroll" data-delay="0">Hello, I'm</p>
+      <h1 class="hero-name animate-on-scroll" data-delay="1"><span id="typed-name">Your Name</span><span class="cursor-blink">|</span></h1>
+      <p class="hero-title animate-on-scroll" data-delay="2">Web Developer & Designer</p>
+      <a href="#projects" class="btn btn-primary btn-ripple animate-on-scroll" data-delay="3">View my work</a>
+    </section>
+
+    <section id="about" class="about">
+      <h2 class="animate-on-scroll">About Me</h2>
+      <p class="animate-on-scroll" data-delay="1">I'm a passionate developer who loves building clean, responsive websites and applications. I enjoy turning ideas into reality with code and creating great user experiences.</p>
+    </section>
+
+    <section id="projects" class="projects">
+      <h2 class="animate-on-scroll">Projects</h2>
+      <div class="project-grid">
+        <article class="project-card animate-on-scroll" data-tilt data-delay="0">
+          <div class="project-placeholder">01</div>
+          <h3>Project One</h3>
+          <p>A brief description of your first project and what technologies you used.</p>
+          <a href="#" class="project-link">View project →</a>
+        </article>
+        <article class="project-card animate-on-scroll" data-tilt data-delay="1">
+          <div class="project-placeholder">02</div>
+          <h3>Project Two</h3>
+          <p>Describe your second project and the problem it solves.</p>
+          <a href="#" class="project-link">View project →</a>
+        </article>
+        <article class="project-card animate-on-scroll" data-tilt data-delay="2">
+          <div class="project-placeholder">03</div>
+          <h3>Project Three</h3>
+          <p>Another project showcase with key highlights.</p>
+          <a href="#" class="project-link">View project →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="skills">
+      <h2 class="animate-on-scroll">Skills</h2>
+      <ul class="skills-list">
+        <li class="animate-on-scroll" data-delay="0">JavaScript</li>
+        <li class="animate-on-scroll" data-delay="1">HTML & CSS</li>
+        <li class="animate-on-scroll" data-delay="2">React</li>
+        <li class="animate-on-scroll" data-delay="3">Node.js</li>
+        <li class="animate-on-scroll" data-delay="4">Git</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2 class="animate-on-scroll">Get In Touch</h2>
+      <p class="animate-on-scroll" data-delay="1">I'm open to new opportunities and collaborations.</p>
+      <a href="mailto:you@example.com" class="btn btn-primary btn-ripple animate-on-scroll" data-delay="2">Send Email</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Your Name. Built with JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
